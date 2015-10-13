@@ -1,1 +1,1 @@
-Welcome to the volvo wiki!
+Welcome to the wiki!
